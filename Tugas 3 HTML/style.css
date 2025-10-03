@@ -1,0 +1,36 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        to bottom,
+        rgb(213, 243, 255),
+        rgb(138, 159, 193),
+        rgb(92, 92, 154)
+    );
+}
+
+
+h1{
+    text-align: center;
+    color: rgb(50, 20, 184);
+    text-shadow: 2px 2px 4px rgb(121, 121, 121);
+}
+    
+p{
+    font-family: sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+.animate-text{
+    color: blueviolet;
+    font-size: 20px;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0% {opacity: 1;}
+    50% {opacity: 0.5;}
+    100% {opacity: 1;}
+}
